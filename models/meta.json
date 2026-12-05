@@ -1,0 +1,86 @@
+{
+  "best_model": "Logistic Regression + short-text augmentation",
+  "classes": [
+    "Anxiety",
+    "Bipolar",
+    "Depression",
+    "Normal",
+    "Personality disorder",
+    "Stress",
+    "Suicidal"
+  ],
+  "metrics": {
+    "Accuracy": 0.733,
+    "Precision (macro)": 0.6564,
+    "Recall (macro)": 0.7047,
+    "F1 (macro)": 0.6774,
+    "F1 (weighted)": 0.7355
+  },
+  "all_results": [
+    {
+      "Model": "Multinomial Naive Bayes",
+      "Accuracy": 0.6722,
+      "Precision (macro)": 0.7375,
+      "Recall (macro)": 0.515,
+      "F1 (macro)": 0.5497,
+      "F1 (weighted)": 0.6663
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.7414,
+      "Precision (macro)": 0.6848,
+      "Recall (macro)": 0.7048,
+      "F1 (macro)": 0.6932,
+      "F1 (weighted)": 0.7403
+    },
+    {
+      "Model": "Linear SVM",
+      "Accuracy": 0.7463,
+      "Precision (macro)": 0.7535,
+      "Recall (macro)": 0.651,
+      "F1 (macro)": 0.6879,
+      "F1 (weighted)": 0.7405
+    }
+  ],
+  "robustness": [
+    {
+      "model": "Original LR",
+      "test_set": "Full test set",
+      "Accuracy": 0.7414,
+      "Precision (macro)": 0.6848,
+      "Recall (macro)": 0.7048,
+      "F1 (macro)": 0.6932,
+      "F1 (weighted)": 0.7403
+    },
+    {
+      "model": "Augmented LR",
+      "test_set": "Full test set",
+      "Accuracy": 0.733,
+      "Precision (macro)": 0.6564,
+      "Recall (macro)": 0.7047,
+      "F1 (macro)": 0.6774,
+      "F1 (weighted)": 0.7355
+    },
+    {
+      "model": "Original LR",
+      "test_set": "Short-text test set",
+      "Accuracy": 0.5899,
+      "Precision (macro)": 0.5593,
+      "Recall (macro)": 0.4482,
+      "F1 (macro)": 0.4781,
+      "F1 (weighted)": 0.5675
+    },
+    {
+      "model": "Augmented LR",
+      "test_set": "Short-text test set",
+      "Accuracy": 0.6118,
+      "Precision (macro)": 0.501,
+      "Recall (macro)": 0.501,
+      "F1 (macro)": 0.496,
+      "F1 (weighted)": 0.6037
+    }
+  ],
+  "train_size": 40283,
+  "test_size": 10071,
+  "sklearn_version": "1.8.0"
+}
