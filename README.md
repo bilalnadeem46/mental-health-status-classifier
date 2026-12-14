@@ -2,7 +2,7 @@
 
 A multiclass NLP text classification model that predicts a person's mental-health status from what they write, deployed as a Streamlit web application.
 
-**Live app:** [deployment link]
+**Live app:** https://mental-health-status-classifier.streamlit.app
 
 > **Disclaimer:** This is an academic project for learning purposes. It is **not** a clinical or diagnostic tool. If you or someone you know is struggling, please contact a mental-health professional or a local helpline ([findahelpline.com](https://findahelpline.com)).
 
